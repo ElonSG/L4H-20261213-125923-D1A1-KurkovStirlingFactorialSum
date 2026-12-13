@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-125923-D1A1-KurkovStirlingFactorialSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "065b7e57b31f96fa8aad897864465f567e578c8cafa65ea92092caec80e5528f",
+      "source": {
+        "revision": "6062920f7da2b11ba0b5736734d49f79fb49952a",
+        "path": "README.md",
+        "sha256": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c",
+        "authors": [
+          "Mikhail Kurkov"
+        ],
+        "locator": "Formula, Stirling identity preceding Conjecture 1, line 8",
+        "prior_credit": "The cited edition states this equality in its formula field."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all natural $n,k$, does $\\left|s(n+k+1,k+1)\\right|=\\sum_{j=0}^{n}\\left|s(k+j,k)\\right|(n+k)!/(k+j)!$ hold?",
+          "title": "A factorial sum for unsigned Stirling numbers",
+          "value": "This checks the exact displayed equality with the source's indexing and initial data."
+        },
+        "zh": {
+          "statement": "对所有自然数 $n,k$，无符号第一类斯特林数是否满足 $\\left|s(n+k+1,k+1)\\right|=\\sum_{j=0}^{n}\\left|s(k+j,k)\\right|(n+k)!/(k+j)!$？",
+          "title": "无符号斯特林数的阶乘和",
+          "value": "核验原文中的等式，保留源条目的指标与初始条件。"
+        }
+      }
+    }
+  }
 }
