@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "|Stirling1(n+k+1, k+1)| = Sum_{j=0..n} |Stirling1(k+j, k)| * (n + k)! / (k + j)!",
+      "id": "source-formula",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n k : ℕ, (Nat.stirlingFirst (n + k + 1) (k + 1) : ℚ) =\n    ∑ j ∈ Finset.range (n + 1), (Nat.stirlingFirst (k + j) k : ℚ) *\n      ((n + k).factorial : ℚ) / ((k + j).factorial : ℚ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6062920f7da2b11ba0b5736734d49f79fb49952a",
+  "reading": {
+    "en": {
+      "contribution": "The Lean target states the unsigned Stirling number identity with the finite factorial-weighted sum for every pair of natural indices and with both endpoints included.",
+      "credit": "The cited edition states this equality in its formula field.",
+      "motivation": "This checks the exact displayed equality with the source's indexing and initial data.",
+      "statement": "For all natural $n,k$, does $\\left|s(n+k+1,k+1)\\right|=\\sum_{j=0}^{n}\\left|s(k+j,k)\\right|(n+k)!/(k+j)!$ hold?",
+      "title": "A factorial sum for unsigned Stirling numbers"
+    },
+    "zh": {
+      "contribution": "形式化原文中的等式及其适用范围。",
+      "credit": "所引版本在公式字段记载这一等式。",
+      "motivation": "核验原文中的等式，保留源条目的指标与初始条件。",
+      "statement": "对所有自然数 $n,k$，无符号第一类斯特林数是否满足 $\\left|s(n+k+1,k+1)\\right|=\\sum_{j=0}^{n}\\left|s(k+j,k)\\right|(n+k)!/(k+j)!$？",
+      "title": "无符号斯特林数的阶乘和"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-125923-D1A1-KurkovStirlingFactorialSum",
+  "review_scope": {
+    "boundary_cases": "At zero row the sum has exactly one term, including the case with zero column.",
+    "correspondence": {
+      "conclusion": "For all natural $n,k$, does $\\left|s(n+k+1,k+1)\\right|=\\sum_{j=0}^{n}\\left|s(k+j,k)\\right|(n+k)!/(k+j)!$ hold?",
+      "correspondence": "The closed Lean proposition states the same equality.",
+      "definitions": "The notation for unsigned Stirling numbers uses the standard Mathlib recurrence and initial values.",
+      "hypotheses": "The indices are natural numbers. Use unsigned Stirling numbers of the first kind. The sum includes zero and the last index, and factorials are cast to the rationals before division.",
+      "reviewer": "site-review-cUwAa4iqieTqx_Xnuh26F0oFysmQRFlibfD14RfT60w",
+      "scope": "Formula, Stirling identity preceding Conjecture 1, line 8",
+      "source_statement": "|Stirling1(n+k+1, k+1)| = Sum_{j=0..n} |Stirling1(k+j, k)| * (n + k)! / (k + j)!"
+    },
+    "dependencies": "Mathlib's definition and recurrence for unsigned Stirling numbers of the first kind.",
+    "domains": "Natural indices and rational factorial ratios.",
+    "nonvacuity": "Both natural indices can equal zero and the factorial denominators are positive.",
+    "preparer": "site-publication-6062920f7da2b11ba0b5736734d49f79fb49952a",
+    "reviewer": "site-review-cUwAa4iqieTqx_Xnuh26F0oFysmQRFlibfD14RfT60w",
+    "source_sha256": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c",
+    "target_digest": "065b7e57b31f96fa8aad897864465f567e578c8cafa65ea92092caec80e5528f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Mikhail Kurkov"
+    ],
+    "locator": "Formula, Stirling identity preceding Conjecture 1, line 8",
+    "path": "README.md",
+    "prior_credit": "The cited edition states this equality in its formula field.",
+    "revision": "6062920f7da2b11ba0b5736734d49f79fb49952a",
+    "sha256": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c"
+  },
+  "source_digest": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c",
+  "sources": {
+    "README.md": {
+      "sha256": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ n k : ℕ, (Nat.stirlingFirst (n + k + 1) (k + 1) : ℚ) =\n    ∑ j ∈ Finset.range (n + 1), (Nat.stirlingFirst (k + j) k : ℚ) *\n      ((n + k).factorial : ℚ) / ((k + j).factorial : ℚ)\n",
+    "state": "preparing",
+    "target_digest": "065b7e57b31f96fa8aad897864465f567e578c8cafa65ea92092caec80e5528f"
+  },
+  "target_id": "proposition"
+}

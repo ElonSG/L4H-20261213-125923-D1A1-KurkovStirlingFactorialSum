@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At row zero the single diagonal term equals one. With cycle parameter zero only the first summand survives.",
+      "clause": "source-formula",
+      "conclusion": "The left count increases both size and cycles by one. The factorial in the numerator uses the original size and the denominator the summation size.",
+      "definitions": "The first kind Stirling numbers count permutations by cycles. Both factorials are cast to rationals for exact division.",
+      "dependencies": "The unsigned first kind recurrence splits off the last term, leaving the prior sum multiplied by the new factorial factor.",
+      "hypotheses": "The summation range includes both endpoints and factorials are positive, so the division needs no extra assumptions.",
+      "nonvacuity": "Zero for both parameters has one term of value one with a nonzero factorial denominator.",
+      "quantifiers": "The row and cycle parameter are independent naturals and the summation variable runs from zero to the row.",
+      "scope_and_credit": "The source prints this convolution as a comparison. The array conjecture following it uses a different kernel and receives separate credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "29f010e1e37ef54ed10398a154b91663cd343ec61941af6641bcdc56a9ee1dd7",
+  "repository": "lean4human/L4H-20261213-125923-D1A1-KurkovStirlingFactorialSum",
+  "reviewer_operation": "site-review-cUwAa4iqieTqx_Xnuh26F0oFysmQRFlibfD14RfT60w",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "This checks the first equality of line eight including all natural arguments, the two factorial arguments, unsigned cycles and both endpoints. The second equality there is assigned to a separate existing local target.",
+  "source_digest": "9a5a86dca0fe9c88e1b178294d4398d90d75861af97e703fcf41b505161f746c",
+  "target_id": "proposition"
+}
